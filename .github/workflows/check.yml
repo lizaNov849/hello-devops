@@ -5,10 +5,10 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-  steps:
-    - name: Fetch repository
-      uses: actions/checkout@v6
-    - name: Check syntax
-      run: bash -n hello.sh
-    - name: Check output
-      run: test "$(bash hello.sh)" = "Hello, DevOps"
+    steps:
+      - name: Fetch repository
+        uses: actions/checkout@v6
+      - name: Check syntax
+        run: bash -n hello.sh
+      - name: Check output
+        run: test "$(bash hello.sh)" = "Hello, DevOps"
